@@ -1,18 +1,22 @@
-# Queda na Floresta — Nova versão
+✨ Queda na Floresta — História Interativa
+Aplicação web interativa de história e aventura em que um voo cai na Serra Negra durante uma tempestade, com personalização do protagonista, grupo de personagens, escolhas narrativas e efeitos visuais e sonoros.
+🌟 Funcionalidades
 
-Visão rápida
-- Projeto: Visual Novel (narrativa longa, escolhas que afetam relações entre personagens)
-- Estrutura mínima criada: `index.html`, `style.css`, `game.js`, `assets/`.
+Personalização do Protagonista: permite definir o nome na história e escolher entre os gêneros Masculino e Feminino na tela inicial.
 
-Como testar
-1. Abra `index.html` no navegador (arrastar para o Chrome/Edge ou usar Live Server).
-2. Clique em "Jogar".
-3. Leia os textos e clique nas opções para avançar.
+Grupo de Personagens: apresenta o protagonista junto aos companheiros Rebeca (Engenheira), Júlia (Bióloga) e Felipe (Médico), com avatares na tela inicial e na barra rápida do grupo durante a partida.
 
-Notas técnicas
-- As relações (Rebeca, Júlia, Felipe, Leonardo) são armazenadas em `state.relations` no `localStorage` quando você salva.
-- Objetivos de capítulo aparecem no topo (não há barra visível de relação por pedido).
-- Para substituir sprites, coloque arquivos em `assets/` com nomes como `rebeca_neutral.svg`, `jogador_happy.svg` etc.
+Navegação e Controles do Jogo: botões para iniciar o jogo, continuar progresso, apagar dados, acessar opções de áudio e som, conferir como jogar e abrir a barra superior com atalhos para Grupo, Mochila, Som e Salvar / Menu, além de mini card popover retrátil.
 
-Backup e reset
-- Se quiser reiniciar, remova `localStorage['vn_state']` ou use o botão de voltar ao início.
+Palco da História e Escolhas: exibe o cenário dinâmico, avatares em cena com destaque para quem fala ou ouve e botões de escolha interativos.
+🛠️ Tecnologias Utilizadas
+
+HTML5 e CSS3 (efeitos de vidro escuro, animações de transição, estrelas cintilantes, física de pressão/borda e transições de cena)
+
+Tailwind CSS (via CDN, configurado em modo dark com paleta personalizada)
+
+Tone.js (via CDN, para recursos de áudio)
+
+JavaScript (Vanilla)
+
+Google Fonts (Poppins)
