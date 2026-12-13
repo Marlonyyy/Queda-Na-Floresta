@@ -1,7 +1,7 @@
 # ✨ Queda na Floresta — História Interativa
 
 Aplicação web interativa de história e aventura em que um voo cai na Serra Negra durante uma tempestade, com personalização do protagonista, grupo de personagens, escolhas narrativas e efeitos visuais e sonoros.
- https://marlonyyy.github.io/Queda-Na-Floresta/
+https://marlonyyy.github.io/Queda-Na-Floresta/
 ## 🌟 Funcionalidades
 
 * **Personalização do Protagonista**: permite definir o nome na história e escolher entre os gêneros Masculino e Feminino na tela inicial.
